@@ -1,0 +1,31 @@
+ubuntu@ip-172-31-39-213:~$ echo "Hello dosto"
+Hello dosto
+ubuntu@ip-172-31-39-213:~$ mkdir tws
+ubuntu@ip-172-31-39-213:~$ mkdir Shell
+ubuntu@ip-172-31-39-213:~$ ls
+Shell  tws
+ubuntu@ip-172-31-39-213:~$ rem r- tws
+Command 'rem' not found, but can be installed with:
+sudo apt install remind
+ubuntu@ip-172-31-39-213:~$ rm -r tws
+ubuntu@ip-172-31-39-213:~$ ls
+Shell
+ubuntu@ip-172-31-39-213:~$ vim hello.txt
+ubuntu@ip-172-31-39-213:~$ cat hello.txt
+#!/bin/bash
+
+echo "I am a devops engineer earning 20lpa "
+echo "I am financially independant"
+echo " i have the prettiest girlfriend"
+echo " I know ill be the richest in my group"
+echo "hey universe plz help me with everything i want to achieve"
+
+ubuntu@ip-172-31-39-213:~$ ./hello.txt
+-bash: ./hello.txt: Permission denied
+ubuntu@ip-172-31-39-213:~$ chmod 764 ./hello.txt
+ubuntu@ip-172-31-39-213:~$ ./hello.txt
+I am a devops engineer earning 20lpa
+I am financially independant
+ i have the prettiest girlfriend
+ I know ill be the richest in my group
+
